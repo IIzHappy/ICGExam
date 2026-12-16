@@ -13,6 +13,7 @@ I used a scrolling noise texture to shift the colours of the water and also disp
 Tint Shader (Player)
 I modified the texture tint shader to allow different parts to be coloured differently. It has a main texture and a colour texture. The idea is that the colour texture would contain a map that allows the colour customization of 4 different parts. Each part should set the value of one channel (rgba) to 1 and the rest to 0. Depending on which channel is set to 1, the chosen colour for that area will be multipled to the main texture.
 <img width="1087" height="581" alt="image" src="https://github.com/user-attachments/assets/779cb191-aa38-409e-a667-4188ac6747cc" />
+<img width="915" height="572" alt="image" src="https://github.com/user-attachments/assets/8b44da05-b3b2-4b89-aeb9-1958b0a0911a" />
 
 
 Transparency Shader (Slash)
