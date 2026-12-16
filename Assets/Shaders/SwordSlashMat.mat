@@ -53,7 +53,7 @@ Material:
     m_Floats:
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _SlashBlend: 0.20904996
+    - _SlashBlend: 0.20826618
     m_Colors:
     - _MainColour: {r: 1, g: 1, b: 1, a: 0.8980392}
     - _SlashEdgeColour: {r: 0.8566037, g: 0, b: 0, a: 0.9411765}
